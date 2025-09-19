@@ -1,0 +1,210 @@
+[
+  {
+    "address": "0xb1b2d032aa2f52347fbcfd08e5c3cc55216e8404",
+    "top_tokens": [
+      {
+        "symbol": "WETH",
+        "hits": 20
+      },
+      {
+        "symbol": "USDT",
+        "hits": 10
+      },
+      {
+        "symbol": "UNI-V2",
+        "hits": 10
+      },
+      {
+        "symbol": "TRWA",
+        "hits": 9
+      },
+      {
+        "symbol": "KANG",
+        "hits": 8
+      },
+      {
+        "symbol": "OVPP",
+        "hits": 6
+      },
+      {
+        "symbol": "RXS",
+        "hits": 5
+      },
+      {
+        "symbol": "REACT",
+        "hits": 5
+      },
+      {
+        "symbol": "UNI-V2",
+        "hits": 4
+      },
+      {
+        "symbol": "UNI-V2",
+        "hits": 4
+      }
+    ],
+    "reasons": [
+      "High interaction count near DEX routers"
+    ]
+  },
+  {
+    "address": "0x4c5f6ad6628d205259443ebcf6cc4cdd7d6cbf81",
+    "top_tokens": [
+      {
+        "symbol": "WETH",
+        "hits": 42
+      },
+      {
+        "symbol": "UNI-V2",
+        "hits": 26
+      },
+      {
+        "symbol": "BOX",
+        "hits": 13
+      },
+      {
+        "symbol": "UNI-V2",
+        "hits": 10
+      },
+      {
+        "symbol": "USDT",
+        "hits": 7
+      },
+      {
+        "symbol": "UNI-V2",
+        "hits": 6
+      },
+      {
+        "symbol": "SAI",
+        "hits": 5
+      },
+      {
+        "symbol": "UFO",
+        "hits": 4
+      },
+      {
+        "symbol": "UNI-V2",
+        "hits": 4
+      },
+      {
+        "symbol": "SIDUS",
+        "hits": 4
+      }
+    ],
+    "reasons": [
+      "High interaction count near DEX routers"
+    ]
+  },
+  {
+    "address": "0x48af281b6238ec308c97f87b3e5ea2651589dbb2",
+    "top_tokens": [
+      {
+        "symbol": "WETH",
+        "hits": 87
+      },
+      {
+        "symbol": "SABAI",
+        "hits": 87
+      }
+    ],
+    "reasons": [
+      "High interaction count near DEX routers"
+    ]
+  },
+  {
+    "address": "0x1175cbbf3c5228ec3c6f972a27a5156953d676d0",
+    "top_tokens": [
+      {
+        "symbol": "WETH",
+        "hits": 60
+      },
+      {
+        "symbol": "UNI-V2",
+        "hits": 60
+      },
+      {
+        "symbol": "APU",
+        "hits": 34
+      },
+      {
+        "symbol": "USDT",
+        "hits": 20
+      },
+      {
+        "symbol": "USDC",
+        "hits": 17
+      },
+      {
+        "symbol": "ETH",
+        "hits": 15
+      },
+      {
+        "symbol": "USDT",
+        "hits": 9
+      },
+      {
+        "symbol": "ERC20",
+        "hits": 7
+      },
+      {
+        "symbol": "ETH",
+        "hits": 5
+      },
+      {
+        "symbol": "USDT",
+        "hits": 4
+      }
+    ],
+    "reasons": [
+      "High interaction count near DEX routers"
+    ]
+  },
+  {
+    "address": "0xbbb5008da7ef90a416a4389fdad3872d6896cff9",
+    "top_tokens": [
+      {
+        "symbol": "WETH",
+        "hits": 46
+      },
+      {
+        "symbol": "ELA",
+        "hits": 18
+      },
+      {
+        "symbol": "BCUT",
+        "hits": 16
+      },
+      {
+        "symbol": "UNI-V2",
+        "hits": 8
+      },
+      {
+        "symbol": "ISP",
+        "hits": 5
+      },
+      {
+        "symbol": "CTA",
+        "hits": 5
+      },
+      {
+        "symbol": "DEVVE",
+        "hits": 4
+      },
+      {
+        "symbol": "USDC",
+        "hits": 3
+      },
+      {
+        "symbol": "XEN",
+        "hits": 2
+      },
+      {
+        "symbol": "INST",
+        "hits": 2
+      }
+    ],
+    "reasons": [
+      "High interaction count near DEX routers"
+    ]
+  }
+]

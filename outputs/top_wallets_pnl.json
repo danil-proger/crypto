@@ -1,0 +1,99 @@
+[
+  {
+    "address": "0xb1b2d032aa2f52347fbcfd08e5c3cc55216e8404",
+    "window_seconds": 2592000,
+    "stable_flows": [
+      {
+        "token": "USDT",
+        "inflow_usd": 800.0,
+        "outflow_usd": 0.0,
+        "net_usd": 800.0
+      }
+    ],
+    "total_in_usd": 800.0,
+    "total_out_usd": 0.0,
+    "net_pnl_usd": 800.0,
+    "roi": 0.99999999875
+  },
+  {
+    "address": "0x4c5f6ad6628d205259443ebcf6cc4cdd7d6cbf81",
+    "window_seconds": 2592000,
+    "stable_flows": [
+      {
+        "token": "USDT",
+        "inflow_usd": 1379.271522,
+        "outflow_usd": 2530.851641,
+        "net_usd": -1151.5801190000002
+      },
+      {
+        "token": "USDC",
+        "inflow_usd": 329.359826,
+        "outflow_usd": 10.0,
+        "net_usd": 319.359826
+      }
+    ],
+    "total_in_usd": 1708.631348,
+    "total_out_usd": 2540.851641,
+    "net_pnl_usd": -832.2202930000003,
+    "roi": -0.32753596454473205
+  },
+  {
+    "address": "0x48af281b6238ec308c97f87b3e5ea2651589dbb2",
+    "window_seconds": 2592000,
+    "stable_flows": [],
+    "total_in_usd": 0,
+    "total_out_usd": 0,
+    "net_pnl_usd": 0,
+    "roi": 0.0
+  },
+  {
+    "address": "0x1175cbbf3c5228ec3c6f972a27a5156953d676d0",
+    "window_seconds": 2592000,
+    "stable_flows": [
+      {
+        "token": "USDT",
+        "inflow_usd": 0.0,
+        "outflow_usd": 0.0,
+        "net_usd": 0.0
+      },
+      {
+        "token": "USDC",
+        "inflow_usd": 0.0,
+        "outflow_usd": 0.0,
+        "net_usd": 0.0
+      },
+      {
+        "token": "DAI",
+        "inflow_usd": 0.0,
+        "outflow_usd": 0.0,
+        "net_usd": 0.0
+      }
+    ],
+    "total_in_usd": 0.0,
+    "total_out_usd": 0.0,
+    "net_pnl_usd": 0.0,
+    "roi": 0.0
+  },
+  {
+    "address": "0xbbb5008da7ef90a416a4389fdad3872d6896cff9",
+    "window_seconds": 2592000,
+    "stable_flows": [
+      {
+        "token": "USDC",
+        "inflow_usd": 1100.289491,
+        "outflow_usd": 1702.246274,
+        "net_usd": -601.9567830000001
+      },
+      {
+        "token": "USDT",
+        "inflow_usd": 0.0,
+        "outflow_usd": 363.968939,
+        "net_usd": -363.968939
+      }
+    ],
+    "total_in_usd": 1100.289491,
+    "total_out_usd": 2066.215213,
+    "net_pnl_usd": -965.925722,
+    "roi": -0.46748553389922215
+  }
+]

@@ -1,0 +1,731 @@
+[
+  {
+    "address": "0xb1b2d032aa2f52347fbcfd08e5c3cc55216e8404",
+    "window_seconds": 2592000,
+    "items": [
+      {
+        "token": "TRWA",
+        "address": "0x7b10d50b5885be4c7985a88408265c109bd1eec8",
+        "received": 71481.55,
+        "sent": 0.0,
+        "net": 71481.55,
+        "price_usd": 0.00898009,
+        "net_usd": 641.9107523395
+      },
+      {
+        "token": "OVPP",
+        "address": "0xb4c6fedd984bc983b1a758d0875f1ea34f81a6af",
+        "received": 7875.04,
+        "sent": 7875.017537939,
+        "net": 0.022462060999714595,
+        "price_usd": 0.153019,
+        "net_usd": 0.003437122112245561
+      },
+      {
+        "token": "WETH",
+        "address": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+        "received": 0.7325594747072786,
+        "sent": 0.0,
+        "net": 0.7325594747072786,
+        "price_usd": 4579.18,
+        "net_usd": 3354.521695390076
+      },
+      {
+        "token": "SPK",
+        "address": "0xc20059e0317de91738d13af027dfc4a50781b066",
+        "received": 35540.0,
+        "sent": 0.0,
+        "net": 35540.0,
+        "price_usd": 0.060414,
+        "net_usd": 2147.1135600000002
+      },
+      {
+        "token": "MAVIA",
+        "address": "0x24fcfc492c1393274b6bcd568ac9e225bec93584",
+        "received": 6418.23,
+        "sent": 8412.923183117873,
+        "net": -1994.6931831178736,
+        "price_usd": 0.165935,
+        "net_usd": -330.98941334066444
+      },
+      {
+        "token": "RXS",
+        "address": "0x9eaebd7e73d97e78c77fab743e6ffa1b550e224c",
+        "received": 0.0,
+        "sent": 119275.89,
+        "net": -119275.89,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "KANG",
+        "address": "0xb1c9d42fa4ba691efe21656a7e6953d999b990c4",
+        "received": 0.0,
+        "sent": 173353.72,
+        "net": -173353.72,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "ZEUS",
+        "address": "0x0f7dc5d02cc1e1f5ee47854d534d332a1081ccc8",
+        "received": 0.0,
+        "sent": 158347039667.85587,
+        "net": -158347039667.85587,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "USDT",
+        "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+        "received": 800.0,
+        "sent": 0.0,
+        "net": 800.0,
+        "price_usd": 1.0,
+        "net_usd": 800.0
+      },
+      {
+        "token": "STBU",
+        "address": "0xa6422e3e219ee6d4c1b18895275fe43556fd50ed",
+        "received": 0.0,
+        "sent": 55652.76978193503,
+        "net": -55652.76978193503,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "NAORIS",
+        "address": "0x1b379a79c91a540b2bcd612b4d713f31de1b80cc",
+        "received": 0.0,
+        "sent": 13434.198751420836,
+        "net": -13434.198751420836,
+        "price_usd": null,
+        "net_usd": null
+      }
+    ],
+    "gas_spent_usd": 0.0,
+    "net_usd": 6612.560031511024,
+    "roi": 0.9999999998487726
+  },
+  {
+    "address": "0x4c5f6ad6628d205259443ebcf6cc4cdd7d6cbf81",
+    "window_seconds": 2592000,
+    "items": [
+      {
+        "token": "CRU",
+        "address": "0x32a7c02e79c4ea1008dd6564b35f131428673c41",
+        "received": 8849.230793323113,
+        "sent": 8849.86720728,
+        "net": -0.6364139568868268,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "USDC",
+        "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+        "received": 615.6837069999999,
+        "sent": 10.0,
+        "net": 605.6837069999999,
+        "price_usd": 1.0,
+        "net_usd": 605.6837069999999
+      },
+      {
+        "token": "WETH",
+        "address": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+        "received": 4.526847590101089,
+        "sent": 2.6488368700000002,
+        "net": 1.8780107201010887,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "BOX",
+        "address": "0x32b77729cd87f1ef2bea4c650c16f89f08472c69",
+        "received": 122007.52497373773,
+        "sent": 119114.71918684,
+        "net": 2892.805786897734,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "APU",
+        "address": "0x594daad7d77592a2b97b725a7ad59d7e188b5bfa",
+        "received": 0.0,
+        "sent": 20526872.15411089,
+        "net": -20526872.15411089,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "SYNT",
+        "address": "0xda987c655ebc38c801db64a8608bc1aa56cd9a31",
+        "received": 98885.95340754098,
+        "sent": 0.0,
+        "net": 98885.95340754098,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "DMTR",
+        "address": "0x51cb253744189f11241becb29bedd3f1b5384fdb",
+        "received": 67447.86265929494,
+        "sent": 0.0,
+        "net": 67447.86265929494,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "UFO",
+        "address": "0x249e38ea4102d0cf8264d3701f1a0e39c4f2dc3b",
+        "received": 0.0,
+        "sent": 34109070899.99688,
+        "net": -34109070899.99688,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "USDT",
+        "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+        "received": 1379.271522,
+        "sent": 2530.851641,
+        "net": -1151.5801190000002,
+        "price_usd": 1.0,
+        "net_usd": -1151.5801190000002
+      },
+      {
+        "token": "ZND",
+        "address": "0x2d8ea194902bc55431420bd26be92b0782dce91d",
+        "received": 3541.820754533279,
+        "sent": 3541.67617496,
+        "net": 0.14457957327886106,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "SIDUS",
+        "address": "0x549020a9cb845220d66d3e9c6d9f9ef61c981102",
+        "received": 0.0,
+        "sent": 1026785.7317251901,
+        "net": -1026785.7317251901,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "UDS",
+        "address": "0x712bd4beb54c6b958267d9db0259abdbb0bff606",
+        "received": 625.7473523443168,
+        "sent": 0.0,
+        "net": 625.7473523443168,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "MYTH",
+        "address": "0xba41ddf06b7ffd89d1267b5a93bfef2424eb2003",
+        "received": 3584.2450322478294,
+        "sent": 0.0,
+        "net": 3584.2450322478294,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "TOMI",
+        "address": "0x4385328cc4d643ca98dfea734360c0f596c83449",
+        "received": 272341.6999891929,
+        "sent": 0.0,
+        "net": 272341.6999891929,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "BB",
+        "address": "0x06c84db1f9899e1203ef3c9f05b2300ba47e4023",
+        "received": 0.0,
+        "sent": 8162.32397049,
+        "net": -8162.32397049,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "VR",
+        "address": "0x7d5121505149065b562c789a0145ed750e6e8cdd",
+        "received": 55542.77097244301,
+        "sent": 55552.75286114,
+        "net": -9.98188869698788,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "TLOS",
+        "address": "0x193f4a4a6ea24102f49b931deeeb931f6e32405d",
+        "received": 173.4302807627763,
+        "sent": 0.0,
+        "net": 173.4302807627763,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "QANX",
+        "address": "0xaaa9214f675316182eaa21c85f0ca99160cc3aaa",
+        "received": 65192.96928583087,
+        "sent": 0.0,
+        "net": 65192.96928583087,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "XVS",
+        "address": "0xd3cc9d8f3689b83c91b7b59cab4946b063eb894a",
+        "received": 40.110333817781296,
+        "sent": 0.0,
+        "net": 40.110333817781296,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "AUTOS",
+        "address": "0xf477ac7719e2e659001455cdda0cc8f3ad10b604",
+        "received": 0.0,
+        "sent": 119893.55953467998,
+        "net": -119893.55953467998,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "VANA",
+        "address": "0x7ff7fa94b8b66ef313f7970d4eebd2cb3103a2c0",
+        "received": 147.7709199557986,
+        "sent": 0.0,
+        "net": 147.7709199557986,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "ALI",
+        "address": "0x6b0b3a982b4634ac68dd83a4dbf02311ce324181",
+        "received": 0.0,
+        "sent": 108925.04917077001,
+        "net": -108925.04917077001,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "ISP",
+        "address": "0xc8807f0f5ba3fa45ffbdc66928d71c5289249014",
+        "received": 2836231.920528333,
+        "sent": 0.0,
+        "net": 2836231.920528333,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "SAI",
+        "address": "0x3567aa22cd3ab9aef23d7e18ee0d7cf16974d7e6",
+        "received": 71323.78580597216,
+        "sent": 239178.95379777,
+        "net": -167855.16799179785,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "CTA",
+        "address": "0x90685e300a4c4532efcefe91202dfe1dfd572f47",
+        "received": 12633.0178376048,
+        "sent": 0.0,
+        "net": 12633.0178376048,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "DEXE",
+        "address": "0xde4ee8057785a7e8e800db58f9784845a5c2cbd6",
+        "received": 0.0,
+        "sent": 234.59124393,
+        "net": -234.59124393,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "NETVR",
+        "address": "0x52498f8d9791736f1d6398fe95ba3bd868114d10",
+        "received": 0.0,
+        "sent": 33749.5336411,
+        "net": -33749.5336411,
+        "price_usd": null,
+        "net_usd": null
+      }
+    ],
+    "gas_spent_usd": 0.0,
+    "net_usd": -545.8964120000003,
+    "roi": -0.9999999981681507
+  },
+  {
+    "address": "0x48af281b6238ec308c97f87b3e5ea2651589dbb2",
+    "window_seconds": 2592000,
+    "items": [
+      {
+        "token": "WETH",
+        "address": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+        "received": 0.2659702329089341,
+        "sent": 0.269945335000581,
+        "net": -0.003975102091646865,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "SABAI",
+        "address": "0xb5d730d442e1d5b119fb4e5c843c48a64202ef92",
+        "received": 153822.12711320707,
+        "sent": 153249.39319549236,
+        "net": 572.7339177147078,
+        "price_usd": null,
+        "net_usd": null
+      }
+    ],
+    "gas_spent_usd": 0.0,
+    "net_usd": 0.0,
+    "roi": 0.0
+  },
+  {
+    "address": "0x1175cbbf3c5228ec3c6f972a27a5156953d676d0",
+    "window_seconds": 2592000,
+    "items": [
+      {
+        "token": "APU",
+        "address": "0x594daad7d77592a2b97b725a7ad59d7e188b5bfa",
+        "received": 181386006.81018865,
+        "sent": 197604562.64200005,
+        "net": -16218555.831811398,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "WETH",
+        "address": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+        "received": 0.0,
+        "sent": 0.0,
+        "net": 0.0,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "USDT",
+        "address": "0x3f7945f9439128531f4979b3583cb0fb53c4550f",
+        "received": 0.0,
+        "sent": 0.0,
+        "net": 0.0,
+        "price_usd": 1.0,
+        "net_usd": 0.0
+      },
+      {
+        "token": "ETH",
+        "address": "0xc513d4bc9fd97783c374ac9f43ee0a3ce9ef08ae",
+        "received": 0.0,
+        "sent": 1.0,
+        "net": -1.0,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "USDC",
+        "address": "0x269bdfe363d49eddfcbd85e9409d5d6f2cfcdecd",
+        "received": 0.0,
+        "sent": 0.0,
+        "net": 0.0,
+        "price_usd": 1.0,
+        "net_usd": 0.0
+      },
+      {
+        "token": "ERC20",
+        "address": "0x773f67800a6d79c0198e8ac798658f80cb346083",
+        "received": 0.0,
+        "sent": 0.0,
+        "net": 0.0,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "DAI",
+        "address": "0x6b89a5ffdbc0494e052e2d6b60d3b321d06b8221",
+        "received": 0.0,
+        "sent": 0.0,
+        "net": 0.0,
+        "price_usd": 1.0,
+        "net_usd": 0.0
+      },
+      {
+        "token": "ETH",
+        "address": "0xc09d668a04360475819f1de5a6f5ee11cbefcf0c",
+        "received": 0.0,
+        "sent": 1.0,
+        "net": -1.0,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "USDC",
+        "address": "0x29369dc7f8313032161cb227d82e40a12056f023",
+        "received": 0.0,
+        "sent": 0.0,
+        "net": 0.0,
+        "price_usd": 1.0,
+        "net_usd": 0.0
+      },
+      {
+        "token": "USDT",
+        "address": "0x09670acb29bfbafa2a65b972213d6a70bd8bd5b4",
+        "received": 0.0,
+        "sent": 0.0,
+        "net": 0.0,
+        "price_usd": 1.0,
+        "net_usd": 0.0
+      },
+      {
+        "token": "ERC20",
+        "address": "0x65a88d452eba0d84c78006b51fc31dad89b249ff",
+        "received": 0.0,
+        "sent": 0.0,
+        "net": 0.0,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "DAl",
+        "address": "0x644a9975f347ce6a0cc31be462cdb3d99a9fc040",
+        "received": 0.0,
+        "sent": 0.0,
+        "net": 0.0,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "CERE",
+        "address": "0x2da719db753dfa10a62e140f436e1d67f2ddb0d6",
+        "received": 0.0,
+        "sent": 0.0,
+        "net": 0.0,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "USDT",
+        "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+        "received": 0.0,
+        "sent": 0.0,
+        "net": 0.0,
+        "price_usd": 1.0,
+        "net_usd": 0.0
+      },
+      {
+        "token": "SPX",
+        "address": "0xe0f63a424a4439cbe457d80e4f4b51ad25b2c56c",
+        "received": 0.0,
+        "sent": 0.0,
+        "net": 0.0,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "KARATE",
+        "address": "0x80008bcd713c38af90a9930288d446bc3bd2e684",
+        "received": 0.0,
+        "sent": 0.0,
+        "net": 0.0,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "WOLF",
+        "address": "0x67466be17df832165f8c80a5a120ccc652bd7e69",
+        "received": 0.0,
+        "sent": 0.0,
+        "net": 0.0,
+        "price_usd": null,
+        "net_usd": null
+      }
+    ],
+    "gas_spent_usd": 0.0,
+    "net_usd": 0.0,
+    "roi": 0.0
+  },
+  {
+    "address": "0xbbb5008da7ef90a416a4389fdad3872d6896cff9",
+    "window_seconds": 2592000,
+    "items": [
+      {
+        "token": "ELA",
+        "address": "0xe6fd75ff38adca4b97fbcd938c86b98772431867",
+        "received": 840.2366927095492,
+        "sent": 660.69,
+        "net": 179.54669270954912,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "WETH",
+        "address": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+        "received": 1.2633765381839996,
+        "sent": 1.9057208065104025,
+        "net": -0.6423442683264029,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "FORT",
+        "address": "0x41545f8b9472d758bb669ed8eaeeecd7a9c4ec29",
+        "received": 7981.461366565198,
+        "sent": 0.0,
+        "net": 7981.461366565198,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "ISP",
+        "address": "0xc8807f0f5ba3fa45ffbdc66928d71c5289249014",
+        "received": 704129.0703348324,
+        "sent": 115559.0,
+        "net": 588570.0703348324,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "BCUT",
+        "address": "0xbef26bd568e421d6708cca55ad6e35f8bfa0c406",
+        "received": 9002.91480408783,
+        "sent": 42817.0,
+        "net": -33814.08519591217,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "ELX",
+        "address": "0x89a8c847f41c0dfa6c8b88638bacca8a0b777da7",
+        "received": 4249.999853380049,
+        "sent": 0.0,
+        "net": 4249.999853380049,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "USDC",
+        "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+        "received": 1100.289491,
+        "sent": 1702.246274,
+        "net": -601.9567830000001,
+        "price_usd": 1.0,
+        "net_usd": -601.9567830000001
+      },
+      {
+        "token": "XEN",
+        "address": "0x06450dee7fd2fb8e39061434babcfc05599a6fb8",
+        "received": 0.0,
+        "sent": 0.0,
+        "net": 0.0,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "INST",
+        "address": "0x6f40d4a6237c257fff2db00fa0510deeecd303eb",
+        "received": 0.0,
+        "sent": 277.55,
+        "net": -277.55,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "DEVVE",
+        "address": "0x8248270620aa532e4d64316017be5e873e37cc09",
+        "received": 2000.0070625309995,
+        "sent": 2000.0,
+        "net": 0.0070625309995193675,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "CTA",
+        "address": "0x90685e300a4c4532efcefe91202dfe1dfd572f47",
+        "received": 7052.546594173486,
+        "sent": 0.0,
+        "net": 7052.546594173486,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "MAGA",
+        "address": "0xd29da236dd4aac627346e1bba06a619e8c22d7c5",
+        "received": 0.0,
+        "sent": 99888884.6,
+        "net": -99888884.6,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "ROOT",
+        "address": "0xa3d4bee77b05d4a0c943877558ce21a763c4fa29",
+        "received": 35899.999999,
+        "sent": 0.0,
+        "net": 35899.999999,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "CPOOL",
+        "address": "0x66761fa41377003622aee3c7675fc7b5c1c2fac5",
+        "received": 6998.990006211256,
+        "sent": 6998.99,
+        "net": 6.211255822563544e-06,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "SWFTC",
+        "address": "0x0bb217e40f8a5cb79adf04e1aab60e5abd0dfc1e",
+        "received": 40000.00004645,
+        "sent": 0.0,
+        "net": 40000.00004645,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "USDT",
+        "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+        "received": 0.0,
+        "sent": 363.968939,
+        "net": -363.968939,
+        "price_usd": 1.0,
+        "net_usd": -363.968939
+      },
+      {
+        "token": "AURORA",
+        "address": "0xaaaaaa20d9e0e2461697782ef11675f668207961",
+        "received": 5997.738334276223,
+        "sent": 0.0,
+        "net": 5997.738334276223,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "OBOL",
+        "address": "0x0b010000b7624eb9b3dfbc279673c76e9d29d5f7",
+        "received": 0.0,
+        "sent": 0.0,
+        "net": 0.0,
+        "price_usd": null,
+        "net_usd": null
+      },
+      {
+        "token": "NYM",
+        "address": "0x525a8f6f3ba4752868cde25164382bfbae3990e1",
+        "received": 5001.051679,
+        "sent": 0.0,
+        "net": 5001.051679,
+        "price_usd": null,
+        "net_usd": null
+      }
+    ],
+    "gas_spent_usd": 0.0,
+    "net_usd": -965.9257220000001,
+    "roi": -0.9999999989647237
+  }
+]

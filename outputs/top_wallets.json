@@ -1,0 +1,52 @@
+[
+  {
+    "address": "0xb1b2d032aa2f52347fbcfd08e5c3cc55216e8404",
+    "score": 0.0,
+    "roi_30d": 0.0,
+    "winrate": 0.0,
+    "max_drawdown": 0.0,
+    "trades": 65,
+    "reason": "DEX-activity near routers, min_txs>=3; fee-adjusted P&L surrogate",
+    "top_tokens": []
+  },
+  {
+    "address": "0x4c5f6ad6628d205259443ebcf6cc4cdd7d6cbf81",
+    "score": 0.0,
+    "roi_30d": 0.0,
+    "winrate": 0.0,
+    "max_drawdown": 0.0,
+    "trades": 51,
+    "reason": "DEX-activity near routers, min_txs>=3; fee-adjusted P&L surrogate",
+    "top_tokens": []
+  },
+  {
+    "address": "0x48af281b6238ec308c97f87b3e5ea2651589dbb2",
+    "score": 0.0,
+    "roi_30d": 0.0,
+    "winrate": 0.0,
+    "max_drawdown": 0.0,
+    "trades": 88,
+    "reason": "DEX-activity near routers, min_txs>=3; fee-adjusted P&L surrogate",
+    "top_tokens": []
+  },
+  {
+    "address": "0x1175cbbf3c5228ec3c6f972a27a5156953d676d0",
+    "score": 0.0,
+    "roi_30d": 0.0,
+    "winrate": 0.0,
+    "max_drawdown": 0.0,
+    "trades": 39,
+    "reason": "DEX-activity near routers, min_txs>=3; fee-adjusted P&L surrogate",
+    "top_tokens": []
+  },
+  {
+    "address": "0xbbb5008da7ef90a416a4389fdad3872d6896cff9",
+    "score": 0.0,
+    "roi_30d": 0.0,
+    "winrate": 0.0,
+    "max_drawdown": 0.0,
+    "trades": 51,
+    "reason": "DEX-activity near routers, min_txs>=3; fee-adjusted P&L surrogate",
+    "top_tokens": []
+  }
+]
